@@ -21,9 +21,9 @@
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
-    "cf": "^1.0.0-beta.14",
+    "cf": "^1.1.0",
     "tsx": "^4.23.15",
-    "wrangler": "^4.139.0"
+    "wrangler": "^4.173.1"
   },
   "dependencies": {
     "@gmemo/core": "0.1.0",
